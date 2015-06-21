@@ -386,7 +386,7 @@
 					<h2 style="background-color:red;border-radius: 8px;background-color: rgba(255, 6, 6, 0.7);">FUNCTION</h2>
 				</td>
 				<td style="text-align:left;background-color:#FAFAFA;">
-					<h3 style="font-style: oblique;">Clears Enemies by the area provided.</h3>
+					<h3 style="font-style: oblique;">ClearEnemiesByArea(%areaInput).</h3>
 				</td>
 			</tr>
 			<tr id="#th">
