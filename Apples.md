@@ -1,1 +1,1 @@
-s
+Land of Blocks Documentation.
